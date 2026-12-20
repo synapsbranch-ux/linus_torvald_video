@@ -1,0 +1,99 @@
+{
+ "voice": {
+  "provider": "ElevenLabs",
+  "name": "Jessica",
+  "voice_id": "cgSgspJ2msm6clMCkdW9",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.4,
+   "similarity_boost": 0.75,
+   "style": 0.3,
+   "use_speaker_boost": true,
+   "speed": 1.0
+  }
+ },
+ "note": "L01 is not narrated: it is Torvalds's own voice from the 2012 clip. Natural pace: speed 1.0, pauses kept, no time-stretch afterwards. Each take is recorded in two variants (a, b) into audio/vo/v2/.",
+ "lines": [
+  {
+   "id": "L02",
+   "text": "Who gets to say that to Nvidia?"
+  },
+  {
+   "id": "L03",
+   "text": "The man who created the system its own AI servers run on."
+  },
+  {
+   "id": "L04",
+   "text": "August 1991. A twenty-one-year-old in Helsinki posts a note:"
+  },
+  {
+   "id": "L05",
+   "text": "just a hobby, won't be big and professional."
+  },
+  {
+   "id": "L06",
+   "text": "That hobby now runs all five hundred of the world's fastest supercomputers."
+  },
+  {
+   "id": "L07",
+   "text": "Your Android phone. A helicopter on Mars."
+  },
+  {
+   "id": "L08",
+   "text": "His price for all of it? Zero. He gave it away under the GPL license."
+  },
+  {
+   "id": "L09",
+   "text": "2005. The kernel loses its version-control tool. He builds a new one in ten days."
+  },
+  {
+   "id": "L10",
+   "text": "He called it Git. Nearly ninety-four in a hundred developers use it."
+  },
+  {
+   "id": "L11",
+   "text": "Where does the man behind all this work? At home. Often in his bathrobe."
+  },
+  {
+   "id": "L12",
+   "text": "So when one chip maker kept its drivers closed to Linux..."
+  }
+ ],
+ "takes": [
+  [
+   "L02",
+   "L03"
+  ],
+  [
+   "L04",
+   "L05"
+  ],
+  [
+   "L06",
+   "L07"
+  ],
+  [
+   "L08"
+  ],
+  [
+   "L09",
+   "L10"
+  ],
+  [
+   "L11",
+   "L12"
+  ]
+ ],
+ "variants": [
+  "a",
+  "b"
+ ],
+ "pick": [
+  "b",
+  "a",
+  "a",
+  "b",
+  "b",
+  "b"
+ ]
+}

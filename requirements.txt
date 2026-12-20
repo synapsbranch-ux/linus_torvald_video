@@ -1,0 +1,8 @@
+numpy
+pillow
+soundfile
+pyloudnorm
+scipy
+opencv-python-headless
+rembg
+onnxruntime

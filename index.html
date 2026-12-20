@@ -1,0 +1,31 @@
+<!doctype html>
+<!-- Linus Torvalds Reel, 1080x1920 @ 24 fps. Open through tools/shot.js or tools/render.js (they serve this folder).
+     window.renderAt(t) draws the frame at film time t (seconds); window.ready turns true when assets are loaded. -->
+<meta charset="utf-8">
+<title>Linus Torvalds Reel</title>
+<style>
+  /* five display fonts: one version of the Reel per font, chosen with ?font=abel|bebas|bitcount|press|tiny5 */
+  @font-face { font-family: 'Abel'; src: url('assets/fonts/display/Abel-Regular.ttf'); }
+  @font-face { font-family: 'Bebas Neue'; src: url('assets/fonts/display/BebasNeue-Regular.ttf'); }
+  @font-face { font-family: 'Bitcount Grid Double'; src: url('assets/fonts/display/BitcountGridDouble-Medium.ttf'); }
+  @font-face { font-family: 'Press Start 2P'; src: url('assets/fonts/display/PressStart2P-Regular.ttf'); }
+  @font-face { font-family: 'Tiny5 Duo'; src: url('assets/fonts/display/Tiny5Duo-Medium.ttf'); }
+  @font-face { font-family: 'Heros'; src: url('assets/fonts/texgyreheros-regular.otf'); font-weight: 400; }
+  @font-face { font-family: 'Heros'; src: url('assets/fonts/texgyreheros-bold.otf'); font-weight: 700; }
+  @font-face { font-family: 'Instrument Serif'; font-style: italic; src: url('/node_modules/@fontsource/instrument-serif/files/instrument-serif-latin-400-italic.woff2'); }
+  @font-face { font-family: 'Instrument Serif'; font-style: normal; src: url('/node_modules/@fontsource/instrument-serif/files/instrument-serif-latin-400-normal.woff2'); }
+  @font-face { font-family: 'UnifrakturCook'; font-weight: 700; src: url('/node_modules/@fontsource/unifrakturcook/files/unifrakturcook-latin-700-normal.woff2'); }
+  @font-face { font-family: 'Pixelify Sans'; font-weight: 700; src: url('/node_modules/@fontsource/pixelify-sans/files/pixelify-sans-latin-700-normal.woff2'); }
+  @font-face { font-family: 'Pixelify Sans'; font-weight: 400; src: url('/node_modules/@fontsource/pixelify-sans/files/pixelify-sans-latin-400-normal.woff2'); }
+  @font-face { font-family: 'VT323'; src: url('/node_modules/@fontsource/vt323/files/vt323-latin-400-normal.woff2'); }
+  @font-face { font-family: 'JetBrains Mono'; font-weight: 700; src: url('/node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-700-normal.woff2'); }
+  @font-face { font-family: 'JetBrains Mono'; font-weight: 400; src: url('/node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-400-normal.woff2'); }
+  @font-face { font-family: 'Poppins'; font-weight: 700; src: url('/node_modules/@fontsource/poppins/files/poppins-latin-700-normal.woff2'); }
+  @font-face { font-family: 'Poppins'; font-weight: 400; src: url('/node_modules/@fontsource/poppins/files/poppins-latin-400-normal.woff2'); }
+  @font-face { font-family: 'Playfair Display'; font-weight: 700; src: url('/node_modules/@fontsource/playfair-display/files/playfair-display-latin-700-normal.woff2'); }
+  @font-face { font-family: 'Playfair Display'; font-weight: 400; src: url('/node_modules/@fontsource/playfair-display/files/playfair-display-latin-400-normal.woff2'); }
+  html, body { margin: 0; background: #000; overflow: hidden; }
+  canvas { display: block; }
+</style>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script type="module" src="film.js"></script>

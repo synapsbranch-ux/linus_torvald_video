@@ -1,0 +1,13 @@
+node_modules/
+out/
+__pycache__/
+
+# Third-party media: not part of this repository and not under its licence (see MEDIA.md)
+media/
+audio/music/
+assets/headlines/
+assets/img/freeze_cut.png
+assets/img/freeze_ol.png
+assets/img/freeze_thr.png
+assets/img/profile_ol.png
+assets/img/src/linus21.jpg

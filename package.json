@@ -1,0 +1,24 @@
+{
+  "name": "linus-torvalds-reel",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A 64-second vertical video about Linus Torvalds, drawn frame by frame in code (canvas 2D, Playwright, ffmpeg)",
+  "license": "MIT",
+  "scripts": {
+    "check": "node tools/check.js",
+    "stills": "node tools/shot.js out/preview --scenes && python3 tools/sheet.py out/preview out/sheet.jpg",
+    "render": "node tools/render.js out/linus.mp4",
+    "prep": "python3 tools/prep_hook.py && python3 tools/prep_assets.py && python3 tools/prep_memes.py",
+    "audio": "python3 tools/timeline.py && python3 tools/music_edit.py audio/music/sublime-ultra-slowed.mp3 out/music_edit.wav && node tools/cues.js && python3 tools/mix.py"
+  },
+  "dependencies": {
+    "@fontsource/instrument-serif": "^5.3.1",
+    "@fontsource/jetbrains-mono": "^5.3.1",
+    "@fontsource/pixelify-sans": "^5.3.1",
+    "@fontsource/playfair-display": "^5.3.1",
+    "@fontsource/poppins": "^5.3.1",
+    "@fontsource/unifrakturcook": "^5.3.1",
+    "@fontsource/vt323": "^5.3.1",
+    "playwright": "1.63.0"
+  }
+}
